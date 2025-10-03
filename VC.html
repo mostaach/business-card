@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Galaxy Code Card</title>
+
+  <!-- Prism.js CSS -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-okaidia.min.css" rel="stylesheet" />
+
+  <style>
+    body, html {
+      margin: 0; padding: 0;
+      width: 100%; height: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #000;
+      overflow: hidden;
+    }
+    .code-window {
+      position: relative;
+      width: 360px;
+      background: rgba(45,43,46,0.9);
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+      font-family: 'Fira Code', monospace;
+      overflow: hidden;
+    }
+    .window-header {
+      display: flex; align-items: center;
+      padding: 0.5rem; background: #3c3a3d;
+    }
+    .window-header .btn {
+      width: 12px; height: 12px; border-radius: 50%;
+      margin-right: 6px;
+    }
+    .btn.red{background:#ff5f56;} .btn.yellow{background:#ffbd2e;} .btn.green{background:#27c93f;}
+    .filename {
+      color: #fff; font-size: 0.9rem;
+      padding: 0.3rem 1rem; background: rgba(45,43,46,0.9);
+    }
+    pre[class*="language-"] {
+      margin: 0; padding: 1rem; overflow-x: auto;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="code-window">
+    <div class="window-header">
+      <span class="btn red"></span>
+      <span class="btn yellow"></span>
+      <span class="btn green"></span>
+    </div>
+    <div class="filename">Business Card.json</div>
+    <pre class="language-json"><code>{
+  "name":  "mehdi laksir",
+  "title": "software developer",
+  "email": "mehdilksir@gmail.com",
+  "phone": "+212 695 959 074"
+}</code></pre>
+  </div>
+
+  <!-- Prism.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-json.min.js"></script>
+
+  <script>
+    // The business card is now centered using CSS.
+    // No additional JavaScript is needed for positioning.
+  </script>
+</body>
+</html>
